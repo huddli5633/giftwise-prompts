@@ -19,5 +19,5 @@ Each system-prompt file contains the full prompt at that stage, not only the cha
 
 ## Links
 
-- Published application: [add the published Build link here]
-- Application code: [add the link to the giftwise-build repository here]
+- Published application: https://giftwise.ai.studio/
+- Application code: https://github.com/huddli5633/giftwise-build
