@@ -2,7 +2,7 @@
 
 GiftWise is an AI gift-recommendation application for university students on a budget. The user describes who the gift is for (their relationship to the recipient, the occasion, a budget in Canadian dollars and the recipient's interests), and GiftWise suggests five gift ideas within that budget, each with a short explanation of why it suits the person. The user can then refine the list by asking for cheaper ideas, more ideas like a particular one, a different category, or something more personal.
 
-This repository holds the system prompts I developed and tested in Google AI Studio Playground for my ARIN 121 final project.
+This repository holds the system prompts we developed and tested in Google AI Studio Playground for my ARIN 121 final project.
 
 ## Files
 
